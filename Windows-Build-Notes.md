@@ -193,7 +193,13 @@ NOTE: This is a really long build.  Use -jN where N is the number of threads you
 
 NOTE:  If anything goes wrong with QT compilation, its faster to delete the folders and unpack them again then to do "make clean" type operations.
 
-Run these steps from a windows command prompt:
+To prevent an error during Marscoin configure when QT static plugins are not found: Edit the file C:/deps/QT/5.7.1/mkspecs/features/default_post.prf and add the line:
+
+    static:win32: QMAKE_LFLAGS += $$QMAKE_LFLAGS_STATIC_LIB
+
+(Doesn't matter where, but I did it right before the "static:mac:" line)
+
+Next, run these steps from a windows command prompt:
 
     C:\> cd C:\deps\QT\5.7.1
 
@@ -218,17 +224,6 @@ Run the following commands
 
     C:\deps\Qt\qttools-opensource-src-5.7.1> mingw32-make -j4
 
-
-
-/* Optional patch if you get "error 2" when compiling
-
-Wordpad edit C:/deps/QT/5.7.1/mkspecs/features/default_post.prf and add the line:
-
-    static:win32: QMAKE_LFLAGS += $$QMAKE_LFLAGS_STATIC_LIB
-
-(Doesn't matter where, but I did it right before the "static:mac:" line)
-
-*/ End of optional patch
 
 
 ## 3 Compiling Marscoin
@@ -265,15 +260,15 @@ Once autogen completes, from the mysys shell prompt enter the following:
     -L/c/deps/libevent-2.0.22/.libs \
     -L/c/deps/protobuf-2.6.1/src/.libs \
     -L/c/deps/libpng-1.6.37/.libs \
-    -L/c/deps/QT/5.7.1/lib \
+    -L/c/deps/qt/5.7.1/lib \
     -L/c/deps/qrencode-4.0.2/.libs" \
     ./configure \
     --disable-upnp-default \
     --disable-tests \
-    --with-qt-incdir=/c/deps/QT/5.7.1/include \
-    --with-qt-libdir=/c/deps/QT/5.7.1/lib \
-    --with-qt-plugindir=/c/deps/QT/5.7.1/plugins \
-    --with-qt-bindir=/c/deps/QT/5.7.1/bin \
+    --with-qt-incdir=/c/deps/qt/5.7.1/include \
+    --with-qt-libdir=/c/deps/qt/5.7.1/lib \
+    --with-qt-plugindir=/c/deps/qt/5.7.1/plugins \
+    --with-qt-bindir=/c/deps/qt/5.7.1/bin \
     --with-protoc-bindir=/c/deps/protobuf-2.6.1/src \
     --with-incompatible-bdb
 
