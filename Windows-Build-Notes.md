@@ -238,5 +238,64 @@ Make a BOOST_ROOT environment variable.  best to place it in your mysys.bat file
 be on your desktop now.  that way it's there whenever you startup the shell.
 Enter the following in the mysys shell or add it to the top (after the comment section) of the mysys.bat file.
 
-    $ set BOOST_ROOT=/c/deps/boost_1_66_0
+    $ set BOOST_ROOT=/c/deps/boost_1_59_0
 
+
+### 3.2 Run Autogen.sh
+
+From the mysys shell prompt cd to the root of the source code directory
+and type the following command (for example, cd c:/marscoin and NOT c:/marscoin/src):
+
+    $ ./autogen.sh
+
+
+### 3.3  Set Build Flags & Configure
+
+Once autogen completes, from the mysys shell prompt enter the following:
+
+    $ CPPFLAGS="-I/c/deps/db-4.8.30/build_unix \
+-I/c/deps/openssl-1.0.2s/include \
+-I/c/deps/libevent-2.0.22/include \
+-I/c/deps \
+-I/c/deps/protobuf-2.6.1/src \
+-I/c/deps/libpng-1.6.37 \
+-I/c/deps/qrencode-4.0.2" \
+LDFLAGS="-L/c/deps/db-4.8.30/build_unix \
+-L/c/deps/openssl-1.0.2s \
+-L/c/deps/libevent-2.0.22/.libs \
+-L/c/deps/protobuf-2.6.1/src/.libs \
+-L/c/deps/libpng-1.6.37/.libs \
+-L/c/deps/QT/5.7.1/lib \
+-L/c/deps/qrencode-4.0.2/.libs" \
+./configure \
+--disable-upnp-default \
+--disable-tests \
+--with-qt-incdir=/c/deps/QT/5.7.1/include \
+--with-qt-libdir=/c/deps/QT/5.7.1/lib \
+--with-qt-plugindir=/c/deps/QT/5.7.1/plugins \
+--with-qt-bindir=/c/deps/QT/5.7.1/bin \
+--with-protoc-bindir=/c/deps/protobuf-2.6.1/src \
+--with-incompatible-bdb
+
+
+NOTE: If using miniupnpc, add the following line to LDFLAGS:
+
+    -L/c/deps/miniupnpc \
+
+
+### 3.4 Make
+
+After the configure script finishes it's finally time to compile.
+From the msys shell prompt enter the following (this is the same for both 32-bit and 64-bit):
+
+make -j4
+
+
+### 3.5 Strip
+
+Finally you can strip the executables if you wish.  Stripping will remove debug symbols and greatly reduce the final file size of the executables.
+
+strip src/marscoin-tx.exe
+strip src/marscoin-cli.exe
+strip src/marscoind.exe
+strip src/qt/marscoin-qt.exe
