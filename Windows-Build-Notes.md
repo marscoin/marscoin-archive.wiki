@@ -70,21 +70,35 @@ From a MinGW shell unpack the source archive, configure and make:
 
 
 ### 2.3 Boost: https://sourceforge.net/projects/boost/files/boost/1.59.0/
-(Download 7z or zip) NOTE: make sure you don't use tarballs, as unix EOL markers can break batch files.
+Download either the zip or the 7z archive, unpack boost inside your C:\deps folder, then bootstrap and compile 
+from a Windows command prompt:
+
+NOTE: make sure you don't use tarballs, as unix EOL markers can break batch files.
 
 This will compile the required boost libraries and put them into the stage folder (C:\deps\boost_1_59_0\stage).
 
-    $ cd C:\deps\boost_1_59_0\
+NOTE: Run these commands with the normal CMD interpreter, not msys!!
 
-    $ bootstrap.bat gcc
+    **C:\deps\boost_1_59_0>** cd C:\deps\boost_1_59_0\
 
-    $ b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc variant=release link=static threading=multi runtime-link=static stage
+    **C:\deps\boost_1_59_0>** ./bootstrap.bat gcc
+
+    **C:\deps\boost_1_59_0>** ./b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc variant=release link=static threading=multi runtime-link=static stage
 
 
 
 ### 2.4 Libnevent https://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
+Download and unpack, then run from the mysys shell:
 
+    $ tar -xvfz libevent-2.0.22-stable.tar.gz 
 
+    $ mv ./libevent-2.0.22-stable ./libevent-2.0.22
+
+    $ cd libevent-2.0.22
+
+    $ ./configure --disable-shared
+
+    $ make
 
 
 ### 2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
