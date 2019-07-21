@@ -214,7 +214,7 @@ Run the following commands
 
     C:\> cd C:\deps\Qt\qttools-opensource-src-5.7.1
 
-    C:\deps\Qt\qttools-opensource-src-5.7.1> qmake qttools.pro  (very fast!)
+    C:\deps\Qt\qttools-opensource-src-5.7.1> qmake qttools.pro
 
     C:\deps\Qt\qttools-opensource-src-5.7.1> mingw32-make -j4
 
