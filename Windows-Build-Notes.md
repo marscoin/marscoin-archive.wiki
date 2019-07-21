@@ -172,13 +172,50 @@ LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw32/i686-w64-mingw32/lib/libz.a" \
 
 
 ### 2.9 Qt5
+Download Qt5 base and tools: 
+http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qtbase-opensource-src-5.7.1.7z
+http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qttools-opensource-src-5.7.1.7z
 
-* Note:  Personally found this to be the biggest pain to get to compile.  This step can take hours as well. 
-Qt must be configured with ssl and zlib support.
-Download and unpack Qt base and tools sources: http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qtbase-opensource-src-5.7.1.7z
-http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qttools-opensource-src-5.7.1.7zr
+Unpack each into the new subfolder C:\deps\QT and rename the qtbase-opensource-src-5.7.1 to just 5.7.1
 
-Unpack each into c:\deps\QT and rename the qtbase-opensource-src-5.7.1 to just 5.7.1
+So when done you should have:
+C:\deps\QT\5.7.1
+C:\deps\QT\qttools-opensource-src-5.7.1
+
+NOTE: Some report that Windows anti-virus programs need to be disabled (or the ..\QT folder excluded) for QT to be built right
+
+NOTE: Qt must be configured with ssl and zlib support.
+
+NOTE: This is a really long build.  Use -jN where N is the number of threads your PC has.  -j4 is just an example.
+
+NOTE:  If anything goes wrong with QT compilation, its faster to delete the folders and unpack them again then to do "make clean" type operations.
+
+Run these steps from a windows command prompt:
+
+    C:\> cd C:\deps\QT\5.7.1
+
+    C:\deps\QT\5.7.1> configure.bat -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I c:\deps\openssl-1.0.2s\include -L c:\deps\openssl-1.0.2s
+
+    C:\deps\QT\5.7.1> mingw32-make -j4
+
+Add to $PATH: C:\deps\Qt\5.7.1\bin;C:\deps\Qt\qttools-opensource-src-5.7.1
+(Control Panel -> System -> Advanced System Settings -> Environment Variable)
+
+Close and reopen a windows command prompt to pick up the new PATH variable
+
+Confirm your PATH is correct:
+
+    C:\> echo %path%
+
+Run the following commands
+
+    C:\> cd C:\deps\Qt\qttools-opensource-src-5.7.1
+
+    C:\deps\Qt\qttools-opensource-src-5.7.1> qmake qttools.pro  (very fast!)
+
+    C:\deps\Qt\qttools-opensource-src-5.7.1> mingw32-make -j4
+
+
 
 /* Optional patch if you get "error 2" when compiling
 
@@ -191,27 +228,9 @@ Wordpad edit C:/deps/QT/5.7.1/mkspecs/features/default_post.prf and add the line
 */ End of optional patch
 
 Note:  This is a really long build.  Use -jN where N is the number of threads your PC has.  -j4 is just an example.
-Note:  Some report that Windows anti-virus programs need to be disabled (or the ..\QT folder excluded) for QT to be built right
 
-Then from a windows command prompt:
+Run these steps from a windows command prompt:
 
-cd C:\deps\QT\5.7.1
-configure.bat -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I c:\deps\openssl-1.0.2o\include -L c:\deps\openssl-1.0.2o
-
-mingw32-make -j4
-
-Add C:\deps\Qt\5.7.1\bin;C:\deps\Qt\qttools-opensource-src-5.7.1 to your Windows PATH environment variable (Control Panel -> System -> Advanced System Settings -> Environment Variable)
-
-Close and reopen a windows command prompt to pick up the new PATH variable
-
-echo %path% - and make sure your additions took
-
-
-cd C:\deps\Qt\qttools-opensource-src-5.7.1
-qmake qttools.pro  (very fast!)
-mingw32-make -j4
-
-Note:  If anything goes wrong in the above 2 steps, its faster to delete the folders and unpack them again then to do "make clean" type operations.
 
 
 ### 2.10 Install NSIS: https://sourceforge.net/projects/nsis/files/latest/download
