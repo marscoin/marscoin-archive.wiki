@@ -134,36 +134,38 @@ Then from msys shell:
     $ make
 
 
-### 2.7 qrencode:
-Download and unpack http://download.sourceforge.net/libpng/libpng-1.6.34.tar.gz inside your deps folder
-then configure and make:
+### 2.7 libpng https://sourceforge.net/projects/libpng/files/libpng16/1.6.37/libpng-1.6.37.tar.gz/download
+Download and unpack inside your deps folder then configure and make:
 
-cd /c/deps/libpng-1.6.34
-configure --disable-shared
-make
-*  Make will likely fail with a: pnglibconf.h:200:54: error: expected identifier or '(' before '-' token 
-*  Fix by editing (use wordpad) pnglibconf.h and removing the extra tab and spaces on the #defines near the bottom
-*  Hopefully future releases will have this fixed (1.6.35 does not...).
-*  Rerun make after editing and it should complete fine
-cp .libs/libpng16.a .libs/libpng.a
+    $ tar xvzf libpng-1.6.37.tar.gz
 
-Download and unpack http://fukuchi.org/works/qrencode/qrencode-4.0.2.tar.gz inside your deps folder 
-then configure and make:
+    $ cd libpng-1.6.37
+
+    $ configure --disable-shared
+
+    $ make
+
+    $ cp .libs/libpng16.a .libs/libpng.a
+
+
+### 2.8 qrencode http://fukuchi.org/works/qrencode/qrencode-4.0.2.tar.gz
+Download and unpack inside your deps folder then configure and make:
 
 NOTE: If you are using the 32-bit toolchain, use the following LIBS line instead:
 LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw32/i686-w64-mingw32/lib/libz.a" \
 
-cd /c/deps/qrencode-4.0.2
+    $ cd /c/deps/qrencode-4.0.2
 
-LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw64/x86_64-w64-mingw32/lib/libz.a" \
-png_CFLAGS="-I../libpng-1.6.34" \
-png_LIBS="-L../libpng-1.6.34/.libs" \
-configure --enable-static --disable-shared --without-tools
+    $  LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw64/x86_64-w64-mingw32/lib/libz.a" \
+    png_CFLAGS="-I../libpng-1.6.34" \
+    png_LIBS="-L../libpng-1.6.34/.libs" \
 
-make
+    $ configure --enable-static --disable-shared --without-tools
+
+    $ make
 
 
-### 2.8 Qt5
+### 2.9 Qt5
 
 * Note:  Personally found this to be the biggest pain to get to compile.  This step can take hours as well. 
 Qt must be configured with ssl and zlib support.
@@ -206,7 +208,7 @@ mingw32-make -j4
 Note:  If anything goes wrong in the above 2 steps, its faster to delete the folders and unpack them again then to do "make clean" type operations.
 
 
-### 2.9 Install NSIS: https://sourceforge.net/projects/nsis/files/latest/download
+### 2.10 Install NSIS: https://sourceforge.net/projects/nsis/files/latest/download
 
 
 
