@@ -135,6 +135,8 @@ Then from msys shell:
 
 
 ### 2.7 libpng https://sourceforge.net/projects/libpng/files/libpng16/1.6.37/libpng-1.6.37.tar.gz/download
+
+
 Download and unpack inside your deps folder then configure and make:
 
     $ tar xvzf libpng-1.6.37.tar.gz
@@ -142,6 +144,8 @@ Download and unpack inside your deps folder then configure and make:
     $ cd libpng-1.6.37
 
     $ configure --disable-shared
+
+NOTE: There is an error in pnglibconf.h where several #define statements have extra tabs & spaces before the value set.  Open this file up in a text editor and fix these before running make.
 
     $ make
 
