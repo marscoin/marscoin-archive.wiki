@@ -55,7 +55,7 @@ Exact Steps:
 
     $ make
 
-2.2 Berkeley DB: http://download.oracle.com/berkeley-db/db-4.8.30.tar.gz
+### 2.2 Berkeley DB: http://download.oracle.com/berkeley-db/db-4.8.30.tar.gz
 From a MinGW shell unpack the source archive, configure and make:
 
     $ cd /c/deps/
@@ -69,7 +69,7 @@ From a MinGW shell unpack the source archive, configure and make:
     $ make
 
 
-2.3 Boost: https://sourceforge.net/projects/boost/files/boost/1.59.0/
+### 2.3 Boost: https://sourceforge.net/projects/boost/files/boost/1.59.0/
 (Download 7z or zip) NOTE: make sure you don't use tarballs, as unix EOL markers can break batch files.
 
 This will compile the required boost libraries and put them into the stage folder (C:\deps\boost_1_59_0\stage).
@@ -82,5 +82,9 @@ This will compile the required boost libraries and put them into the stage folde
 
 
 
-2.4 Libnevent https://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
-2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
+### 2.4 Libnevent https://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
+
+
+
+
+### 2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
