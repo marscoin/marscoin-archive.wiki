@@ -254,28 +254,28 @@ and type the following command (for example, cd c:/marscoin and NOT c:/marscoin/
 Once autogen completes, from the mysys shell prompt enter the following:
 
     $ CPPFLAGS="-I/c/deps/db-4.8.30/build_unix \
--I/c/deps/openssl-1.0.2s/include \
--I/c/deps/libevent-2.0.22/include \
--I/c/deps \
--I/c/deps/protobuf-2.6.1/src \
--I/c/deps/libpng-1.6.37 \
--I/c/deps/qrencode-4.0.2" \
-LDFLAGS="-L/c/deps/db-4.8.30/build_unix \
--L/c/deps/openssl-1.0.2s \
--L/c/deps/libevent-2.0.22/.libs \
--L/c/deps/protobuf-2.6.1/src/.libs \
--L/c/deps/libpng-1.6.37/.libs \
--L/c/deps/QT/5.7.1/lib \
--L/c/deps/qrencode-4.0.2/.libs" \
-./configure \
---disable-upnp-default \
---disable-tests \
---with-qt-incdir=/c/deps/QT/5.7.1/include \
---with-qt-libdir=/c/deps/QT/5.7.1/lib \
---with-qt-plugindir=/c/deps/QT/5.7.1/plugins \
---with-qt-bindir=/c/deps/QT/5.7.1/bin \
---with-protoc-bindir=/c/deps/protobuf-2.6.1/src \
---with-incompatible-bdb
+    -I/c/deps/openssl-1.0.2s/include \
+    -I/c/deps/libevent-2.0.22/include \
+    -I/c/deps \
+    -I/c/deps/protobuf-2.6.1/src \
+    -I/c/deps/libpng-1.6.37 \
+    -I/c/deps/qrencode-4.0.2" \
+    LDFLAGS="-L/c/deps/db-4.8.30/build_unix \
+    -L/c/deps/openssl-1.0.2s \
+    -L/c/deps/libevent-2.0.22/.libs \
+    -L/c/deps/protobuf-2.6.1/src/.libs \
+    -L/c/deps/libpng-1.6.37/.libs \
+    -L/c/deps/QT/5.7.1/lib \
+    -L/c/deps/qrencode-4.0.2/.libs" \
+    ./configure \
+    --disable-upnp-default \
+    --disable-tests \
+    --with-qt-incdir=/c/deps/QT/5.7.1/include \
+    --with-qt-libdir=/c/deps/QT/5.7.1/lib \
+    --with-qt-plugindir=/c/deps/QT/5.7.1/plugins \
+    --with-qt-bindir=/c/deps/QT/5.7.1/bin \
+    --with-protoc-bindir=/c/deps/protobuf-2.6.1/src \
+    --with-incompatible-bdb
 
 
 NOTE: If using miniupnpc, add the following line to LDFLAGS:
