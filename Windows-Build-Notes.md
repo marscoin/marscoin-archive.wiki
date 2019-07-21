@@ -1,6 +1,6 @@
-# MinGW approach
+# Build Marscoin's Windows stack using the MinGW approach
 
-## Set up MinGW
+## 1. Set up MinGW
 
 ### 1.1 Install msys shell:
 http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download
