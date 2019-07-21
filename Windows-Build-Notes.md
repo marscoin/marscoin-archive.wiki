@@ -79,11 +79,11 @@ This will compile the required boost libraries and put them into the stage folde
 
 NOTE: Run these commands with the normal CMD interpreter, not msys!!
 
-    **C:\deps\boost_1_59_0>** cd C:\deps\boost_1_59_0\
+    C:\deps\boost_1_59_0> cd C:\deps\boost_1_59_0\
 
-    **C:\deps\boost_1_59_0>** ./bootstrap.bat gcc
+    C:\deps\boost_1_59_0> ./bootstrap.bat gcc
 
-    **C:\deps\boost_1_59_0>** ./b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc variant=release link=static threading=multi runtime-link=static stage
+    C:\deps\boost_1_59_0> ./b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc variant=release link=static threading=multi runtime-link=static stage
 
 
 
@@ -102,17 +102,36 @@ Download and unpack, then run from the mysys shell:
 
 
 ### 2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
+Note: Miniupnpc is optional and only needs to be installed if your building a public wallet, for private use UPNP is NOT recommended.
+
+Unpack Miniupnpc to C:\deps, rename containing folder from "miniupnpc-2.0.20170509" to "miniupnpc" then 
+from a Windows command prompt:
+
+    C:\> cd C:\deps\miniupnpc
+
+    C:\deps\miniupnpc> set "OLD_CC=%CC%"
+
+    C:\deps\miniupnpc> set "CC=gcc"
+
+    C:\deps\miniupnpc> mingw32-make -f Makefile.mingw init upnpc-static
+
+    C:\deps\miniupnpc> set "CC=%OLD_CC%"
+
+NOTE: Miniupnpc version has been updated to 2.0.20170509 due to CVE-2017-8798
+In v2.0.20170509 Makefile.mingw changed the CC definition to "CC ?= gcc" which can cause issues,
+so the value for CC needs to be explicitly set prior to calling mingw32-make.
 
 
-
-### 2.6 protoc and libprotobuf:
-Download https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz
+### 2.6 protoc and libprotobuf: https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz
 Then from msys shell:
 
-tar xvfz protobuf-2.6.1.tar.gz
-cd /c/deps/protobuf-2.6.1
-configure --disable-shared
-make
+    $ tar xvfz protobuf-2.6.1.tar.gz
+
+    $ cd /c/deps/protobuf-2.6.1
+
+    $ configure --disable-shared
+
+    $ make
 
 
 ### 2.7 qrencode:
