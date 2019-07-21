@@ -11,7 +11,7 @@ msys-autoconf-bin
 msys-automake-bin
 msys-libtool-bin
 
-Make sure no mingw packages are checked for installation or present from a previous install. Only the above msys packages should be installed. Also make sure that msys-gcc and msys-w32api packages are not installed.
+IMPORTANT: Make sure no mingw packages are checked for installation or present from a previous install. Only the above msys packages should be installed. Also make sure that the msys-gcc and msys-w32api packages are not installed.  This will cause compiler errors later if these older versions are installed.
 
 then click on Installation -> Apply changes
 
@@ -90,7 +90,7 @@ NOTE: Run these commands with the normal CMD interpreter, not msys!!
 ### 2.4 Libnevent https://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
 Download and unpack, then run from the mysys shell:
 
-    $ tar -xvfz libevent-2.0.22-stable.tar.gz 
+    $ tar xvfz libevent-2.0.22-stable.tar.gz 
 
     $ mv ./libevent-2.0.22-stable ./libevent-2.0.22
 
@@ -102,3 +102,101 @@ Download and unpack, then run from the mysys shell:
 
 
 ### 2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
+
+
+
+### 2.6 protoc and libprotobuf:
+Download https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz
+Then from msys shell:
+
+tar xvfz protobuf-2.6.1.tar.gz
+cd /c/deps/protobuf-2.6.1
+configure --disable-shared
+make
+
+
+### 2.7 qrencode:
+Download and unpack http://download.sourceforge.net/libpng/libpng-1.6.34.tar.gz inside your deps folder
+then configure and make:
+
+cd /c/deps/libpng-1.6.34
+configure --disable-shared
+make
+*  Make will likely fail with a: pnglibconf.h:200:54: error: expected identifier or '(' before '-' token 
+*  Fix by editing (use wordpad) pnglibconf.h and removing the extra tab and spaces on the #defines near the bottom
+*  Hopefully future releases will have this fixed (1.6.35 does not...).
+*  Rerun make after editing and it should complete fine
+cp .libs/libpng16.a .libs/libpng.a
+
+Download and unpack http://fukuchi.org/works/qrencode/qrencode-4.0.2.tar.gz inside your deps folder 
+then configure and make:
+
+NOTE: If you are using the 32-bit toolchain, use the following LIBS line instead:
+LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw32/i686-w64-mingw32/lib/libz.a" \
+
+cd /c/deps/qrencode-4.0.2
+
+LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw64/x86_64-w64-mingw32/lib/libz.a" \
+png_CFLAGS="-I../libpng-1.6.34" \
+png_LIBS="-L../libpng-1.6.34/.libs" \
+configure --enable-static --disable-shared --without-tools
+
+make
+
+
+### 2.8 Qt5
+
+* Note:  Personally found this to be the biggest pain to get to compile.  This step can take hours as well. 
+Qt must be configured with ssl and zlib support.
+Download and unpack Qt base and tools sources: http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qtbase-opensource-src-5.7.1.7z
+http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qttools-opensource-src-5.7.1.7zr
+
+Unpack each into c:\deps\QT and rename the qtbase-opensource-src-5.7.1 to just 5.7.1
+
+/* Optional patch if you get "error 2" when compiling
+
+Wordpad edit C:/deps/QT/5.7.1/mkspecs/features/default_post.prf and add the line:
+
+    static:win32: QMAKE_LFLAGS += $$QMAKE_LFLAGS_STATIC_LIB
+
+(Doesn't matter where, but I did it right before the "static:mac:" line)
+
+*/ End of optional patch
+
+Note:  This is a really long build.  Use -jN where N is the number of threads your PC has.  -j4 is just an example.
+Note:  Some report that Windows anti-virus programs need to be disabled (or the ..\QT folder excluded) for QT to be built right
+
+Then from a windows command prompt:
+
+cd C:\deps\QT\5.7.1
+configure.bat -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I c:\deps\openssl-1.0.2o\include -L c:\deps\openssl-1.0.2o
+
+mingw32-make -j4
+
+Add C:\deps\Qt\5.7.1\bin;C:\deps\Qt\qttools-opensource-src-5.7.1 to your Windows PATH environment variable (Control Panel -> System -> Advanced System Settings -> Environment Variable)
+
+Close and reopen a windows command prompt to pick up the new PATH variable
+
+echo %path% - and make sure your additions took
+
+
+cd C:\deps\Qt\qttools-opensource-src-5.7.1
+qmake qttools.pro  (very fast!)
+mingw32-make -j4
+
+Note:  If anything goes wrong in the above 2 steps, its faster to delete the folders and unpack them again then to do "make clean" type operations.
+
+
+### 2.9 Install NSIS: https://sourceforge.net/projects/nsis/files/latest/download
+
+
+
+## 3 Compiling Marscoin
+
+### 3.1 Set up environment variables
+Make a BOOST_ROOT environment variable.  best to place it in your mysys.bat file which should
+be on your desktop now.  that way it's there whenever you startup the shell.
+Enter the following in the mysys shell or add it to the top (after the comment section) of the mysys.bat file.
+
+    $ set BOOST_ROOT=/c/deps/boost_1_66_0
+
