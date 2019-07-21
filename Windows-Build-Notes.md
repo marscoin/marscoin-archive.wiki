@@ -70,5 +70,17 @@ From a MinGW shell unpack the source archive, configure and make:
 
 
 2.3 Boost: https://sourceforge.net/projects/boost/files/boost/1.59.0/
+(Download 7z or zip) NOTE: make sure you don't use tarballs, as unix EOL markers can break batch files.
+
+This will compile the required boost libraries and put them into the stage folder (C:\deps\boost_1_59_0\stage).
+
+    $ cd C:\deps\boost_1_59_0\
+
+    $ bootstrap.bat gcc
+
+    $ b2 --build-type=complete --with-chrono --with-filesystem --with-program_options --with-system --with-thread toolset=gcc variant=release link=static threading=multi runtime-link=static stage
+
+
+
 2.4 Libnevent https://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
 2.5 Miniupnpc https://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-2.0.20170509.tar.gz
