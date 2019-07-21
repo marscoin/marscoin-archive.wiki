@@ -178,9 +178,12 @@ http://download.qt-project.org/archive/qt/5.7/5.7.1/submodules/qttools-opensourc
 
 Unpack each into the new subfolder C:\deps\QT and rename the qtbase-opensource-src-5.7.1 to just 5.7.1
 
-So when done you should have:
-C:\deps\QT\5.7.1
-C:\deps\QT\qttools-opensource-src-5.7.1
+So when done you should have these two directories:
+
+    C:\deps\QT\5.7.1
+
+    C:\deps\QT\qttools-opensource-src-5.7.1
+
 
 NOTE: Some report that Windows anti-virus programs need to be disabled (or the ..\QT folder excluded) for QT to be built right
 
@@ -226,15 +229,6 @@ Wordpad edit C:/deps/QT/5.7.1/mkspecs/features/default_post.prf and add the line
 (Doesn't matter where, but I did it right before the "static:mac:" line)
 
 */ End of optional patch
-
-Note:  This is a really long build.  Use -jN where N is the number of threads your PC has.  -j4 is just an example.
-
-Run these steps from a windows command prompt:
-
-
-
-### 2.10 Install NSIS: https://sourceforge.net/projects/nsis/files/latest/download
-
 
 
 ## 3 Compiling Marscoin
