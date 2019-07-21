@@ -42,6 +42,7 @@ then configure and make:
 NOTE: For 32-bit builds, when you run the ./Configure command below, you must change mingw64 to mingw.
 
 Exact Steps:
+
     $ cd /c/deps/
 
     $ tar xvfz openssl-1.0.2s.tar.gz
@@ -57,18 +58,15 @@ Exact Steps:
 2.2 Berkeley DB: http://download.oracle.com/berkeley-db/db-4.8.30.tar.gz
 From a MinGW shell unpack the source archive, configure and make:
 
+    $ cd /c/deps/
 
-cd /c/deps/
-tar xvfz db-4.8.30.tar.gz
-cd db-4.8.30.NC/build_unix
-../dist/configure --enable-mingw --enable-cxx --disable-shared --disable-replication
-make
+    $ tar xvfz db-4.8.30.tar.gz
 
+    $ cd db-4.8.30/build_unix
 
+    $ ../dist/configure --enable-mingw --enable-cxx --disable-shared --disable-replication
 
-
-
-
+    $ make
 
 
 2.3 Boost: https://sourceforge.net/projects/boost/files/boost/1.59.0/
