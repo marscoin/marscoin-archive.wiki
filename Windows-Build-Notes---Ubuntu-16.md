@@ -6,7 +6,7 @@ Using Ubuntu 16.04.6 LTS - VM on Digital Ocean
 
 Set up core Linux tools
 
-    sudo apt install git build-essential
+    sudo apt install git build-essential pkg-config
 
 Set up Windows-specific Build Tools
 
