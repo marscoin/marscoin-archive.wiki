@@ -1,3 +1,5 @@
+**NOTE: We never got these instructions to work, and they are now superceded with our [Ubuntu 16-based Windows Build Procedure](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16).**
+
 # Build Marscoin's Windows stack using the MinGW approach
 
 ## 1. Set up MinGW
