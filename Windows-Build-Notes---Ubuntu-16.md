@@ -6,7 +6,7 @@ Using Ubuntu 16.04.6 LTS - VM on Digital Ocean
 
 Set up core Linux tools
 
-    sudo apt install git build-essential pkg-config autoreconf
+    sudo apt install git build-essential pkg-config autoreconf libtool
 
 Set up Windows-specific Build Tools
 
@@ -25,6 +25,8 @@ Set up Windows-specific Build Tools
 ## 4. Build Marscoin
 
     cd ..
+
+    ./autogen.sh
 
     ./configure --prefix=`pwd`/depends/x86_64-w64-mingw32
 
