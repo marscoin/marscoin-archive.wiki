@@ -8,25 +8,32 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
 
 # Mac Install Instructions
 
-Install Homebrew https://brew.sh/
+## Install Homebrew https://brew.sh/
 
-Install dependencies including older Berkeley-db and newer gcc / g++ (than what is in XCode)
-      brew install gcc autoconf automake libtool berkeley-db@4 boost miniupnpc openssl pkg-config protobuf qt
+## Install dependencies including older Berkeley-db and newer gcc / g++ (than what is in XCode)
 
-Alias new gcc (since QT5 newest requires C++11 support)
-alias gcc='gcc-9'
-alias g++='g++-9 -std=c++11'
+    brew install gcc autoconf automake libtool berkeley-db@4 boost miniupnpc openssl pkg-config protobuf qt
 
-Manually edited Makefiles (in root and /src) to use gcc-9 and g++-9
+## Alias new gcc (since QT5 newest requires C++11 support)
+
+    alias gcc='gcc-9'
+
+    alias g++='g++-9 -std=c++11'
+
+## Manually edit Makefiles (in root and /src) to use gcc-9 and g++-9
+
 Removed -Qunused-arguments from Makefiles (in root and /src)
 
-export LDFLAGS="-L/usr/local/opt/qt/lib -L/usr/local/opt/openssl/lib -L/usr/local/opt/boost@1.59/lib"
 
-export CPPFLAGS="-I/usr/local/opt/qt/include -I/usr/local/opt/openssl/include -I/usr/local/opt/boost@1.59/include"
+## Set Build Flags
 
-./configure
+    export LDFLAGS="-L/usr/local/opt/qt/lib -L/usr/local/opt/openssl/lib -L/usr/local/opt/boost@1.59/lib"
 
-make
-
+    export CPPFLAGS="-I/usr/local/opt/qt/include -I/usr/local/opt/openssl/include -I/usr/local/opt/boost@1.59/include"
 
 
+## Configure and Make
+
+    ./configure
+
+    make
