@@ -33,6 +33,6 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
 
 ## Configure and Make
 
-    ./configure
+    ./configure --with-boost=/usr/local/opt/boost@1.60
 
     make
