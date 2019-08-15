@@ -2,8 +2,8 @@
 
 Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
 
-1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs
-1. ./configure runs but make is failing due to older G++ compiler that cannot run C++11.  Cannot figure out how to reference g++-9 instead.  I made several edits to the makefile to use direct references but that didn't work.  Also tried alias g++=g++-9 but that also didn't work.
+1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs (5.13.0)
+1. Marscoind, marscoin-tx, and marscoin-cli build but marscoin-qt doesn't due to linker error.  (Cannot find x86_64 symbols)
 
 # Mac Install Instructions
 
