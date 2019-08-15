@@ -29,6 +29,11 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
 
     export CPPFLAGS="-I/usr/local/opt/berkeley-db@4/include -I/usr/local/opt/qt/include -I/usr/local/opt/openssl/include -I/usr/local/opt/boost@1.60/include"
 
+## Clone and cd into repo
+
+   git clone https://github.com/marscoin/marscoin/
+   cd marscoin
+
 ## Run Autogen
 
    ./autogen.sh
