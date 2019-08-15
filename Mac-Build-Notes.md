@@ -21,6 +21,8 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
 
 ## Set Build Flags
 
+    export CXXFLAGS=-std=c++11
+
     export PKG_CONFIG_PATH="/usr/local/opt/qt/lib/pkgconfig"
 
     export LDFLAGS="-L/usr/local/opt/berkeley-db@4/lib -L/usr/local/opt/qt/lib -L/usr/local/opt/openssl/lib -L/usr/local/opt/boost@1.60/lib"
