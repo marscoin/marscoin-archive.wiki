@@ -1,6 +1,6 @@
 ## Current Issues
 
-Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
+Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
 
 1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs (5.13.0)
 1. Marscoind, marscoin-tx, and marscoin-cli build but marscoin-qt doesn't due to linker error.  (Cannot find x86_64 symbols)
