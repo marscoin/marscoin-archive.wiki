@@ -19,16 +19,17 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS Sierra.
 
     alias g++='g++-9 -std=c++11'
 
-## Manually edit Makefiles (in root and /src) to use gcc-9 and g++-9
-
-Removed -Qunused-arguments from Makefiles (in root and /src)
-
-
 ## Set Build Flags
+
+    export PKG_CONFIG_PATH="/usr/local/opt/qt/lib/pkgconfig"
 
     export LDFLAGS="-L/usr/local/opt/berkeley-db@4/lib -L/usr/local/opt/qt/lib -L/usr/local/opt/openssl/lib -L/usr/local/opt/boost@1.60/lib"
 
     export CPPFLAGS="-I/usr/local/opt/berkeley-db@4/include -I/usr/local/opt/qt/include -I/usr/local/opt/openssl/include -I/usr/local/opt/boost@1.60/include"
+
+## Run Autogen
+
+   ./autogen.sh
 
 ## Configure and Make
 
