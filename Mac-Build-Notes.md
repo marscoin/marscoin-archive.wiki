@@ -31,12 +31,12 @@ Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
 
 ## Clone and cd into repo
 
-   git clone https://github.com/marscoin/marscoin/
-   cd marscoin
+    git clone https://github.com/marscoin/marscoin/
+    cd marscoin
 
 ## Run Autogen
 
-   ./autogen.sh
+    ./autogen.sh
 
 ## Configure and Make
 
