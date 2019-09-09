@@ -7,28 +7,28 @@ Using Ubuntu 16.04.6 LTS 64bit - VM on Digital Ocean
     sudo apt-get update
     sudo apt-get upgrade
 
-## 2. Get dependencies support
+## 3. Get dependencies support
 
     sudo add-apt-repository ppa:bitcoin/bitcoin
     sudo apt-get update
     sudo apt-get install libdb4.8-dev libdb4.8++-dev
 
-## 2. Set up Build Environment
+## 4. Set up Build Environment
 
 Set up core Linux tools
 
     sudo apt-get install git build-essential pkg-config autoconf automake libtool libboost-all-dev
 
-## 3. Checkout the Marscoin repo
+## 5. Checkout the Marscoin repo
 
     git clone https://github.com/marscoin/marscoin.git
     cd ./marscoin
 
-## 4. Switch to the latest Marscoin version
+## 6. Switch to the latest Marscoin version
 
     git checkout dev-1.5.4-build
 
-## 5. Build Marscoin!
+## 7. Build Marscoin!
 
     ./autogen.sh
     ./configure
