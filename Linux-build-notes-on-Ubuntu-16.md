@@ -12,6 +12,7 @@ Using Ubuntu 16.04.6 LTS 64bit - VM on Digital Ocean
 Set up core Linux tools
 
     sudo apt-get install git build-essential pkg-config autoconf automake libtool
+    sudo apt-get install libboost-all-dev
 
 ## 3. Checkout the Marscoin repo
 
