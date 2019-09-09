@@ -19,7 +19,7 @@ Set up core Linux tools
     git clone https://github.com/marscoin/marscoin.git
     cd ./marscoin
 
-## 4. Checkout the latest Marscoin version
+## 4. Switch to the latest Marscoin version
 
     git checkout dev-1.5.4-build
 
