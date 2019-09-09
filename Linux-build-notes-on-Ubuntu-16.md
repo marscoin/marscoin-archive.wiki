@@ -11,9 +11,24 @@ Using Ubuntu 16.04.6 LTS 64bit - VM on Digital Ocean
 
 Set up core Linux tools
 
-    sudo apt-get install git build-essential pkg-config autoconf libtool
+    sudo apt-get install git build-essential pkg-config autoconf automake libtool
 
 ## 3. Checkout the Marscoin repo
 
     git clone https://github.com/marscoin/marscoin.git
+    cd ./marscoin
+
+## 4. Checkout the latest Marscoin version
+
+    git checkout dev-1.5.4-build
+
+## 5. Build Marscoin!
+
+    ./autogen.sh
+    ./configure
+    make
+
+
+
+
 
