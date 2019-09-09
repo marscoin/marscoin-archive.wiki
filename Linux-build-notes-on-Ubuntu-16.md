@@ -35,6 +35,8 @@ Set up core Linux tools
     ./configure
     make
 
+This will build the `marscoind` node, the `marscoin-cli` command line interface and `marscoin-tx`.
+
 # Building the QT GUI client
 
 ## 1. Get the necessary modules/components
