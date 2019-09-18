@@ -59,7 +59,7 @@ You will also need a working py-appscript
  
 or
  
-    brew install pip
+    brew install python
     pip install appscript
 
 Now you can run:
