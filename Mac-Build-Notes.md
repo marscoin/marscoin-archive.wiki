@@ -1,15 +1,3 @@
-## Current Issues
-
-Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
-
-1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs (5.13.0)
-1. Needed to copy Foundation.framework into /Developer/Library/Frameworks and disable System Integrity Protection.
-
-Changes pending checkin:
-Makefile: remove references to translation directory on mac deploy step.
-
-
-
 # Mac Install Instructions
 
 ## Install Homebrew https://brew.sh/
@@ -51,9 +39,7 @@ Makefile: remove references to translation directory on mac deploy step.
 
 ## Create DMG for distribution
 
-See note (#2) above on Makefile edit.
-
-You will also need a working py-appscript
+You will need a working py-appscript
 
     sudo easy_install appscript 
  
