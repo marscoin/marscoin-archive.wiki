@@ -1,1 +1,9 @@
 Welcome to the Marscoin Wiki!
+
+## v1.5 Build Notes
+
+[MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes)
+
+[Windows Build Notes](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16)
+
+[Linux Build Notes](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-16)
