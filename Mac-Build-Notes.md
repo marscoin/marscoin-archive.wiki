@@ -3,13 +3,10 @@
 Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
 
 1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs (5.13.0)
-1. Marscoind, marscoin-tx, and marscoin-cli build but marscoin-qt doesn't due to linker error.  (Cannot find x86_64 symbols)
+1. 
 
 Changes pending checkin:
-/src/test/util_tests.cpp
-around line 299, add a space between " and E on several lines to address
-"invalid suffix on literal; C++11 requires a space between literal and identifier"
-
+Makefile: remove references to translation directory on mac deploy step.
 
 
 
@@ -51,3 +48,20 @@ around line 299, add a space between " and E on several lines to address
     ./configure --with-boost=/usr/local/opt/boost@1.60
 
     make
+
+## Create DMG for distribution
+
+See note (#2) above on Makefile edit.
+
+You will also need a working py-appscript
+
+    sudo easy_install appscript 
+ 
+or
+ 
+    brew install pip
+    pip install appscript
+
+Now you can run:
+
+    make deploy
