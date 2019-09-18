@@ -60,6 +60,8 @@ You will also need a working py-appscript
 or
  
     brew install python@2
+    curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+    python2 get-pip.py
     pip install appscript
 
 Now you can run:
