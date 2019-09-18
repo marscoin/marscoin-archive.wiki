@@ -3,7 +3,7 @@
 Attempting to build dev-1.5.4 using Mac mini running MACOS High Sierra.
 
 1. Cannot install older QT5 version on Mac; using latest version that Homebrew installs (5.13.0)
-1. 
+1. Needed to copy Foundation.framework into /Developer/Library/Frameworks and disable System Integrity Protection.
 
 Changes pending checkin:
 Makefile: remove references to translation directory on mac deploy step.
