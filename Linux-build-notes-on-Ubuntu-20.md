@@ -117,5 +117,5 @@ Now run make again
 
 
 Helpful Links:
-https://askubuntu.com/questions/397939/how-to-uninstall-boost-1-49-and-install-boost-1-54-in-ubuntu
-https://github.com/reddcoin-project/reddcoin/issues/103
+* https://askubuntu.com/questions/397939/how-to-uninstall-boost-1-49-and-install-boost-1-54-in-ubuntu
+* https://github.com/reddcoin-project/reddcoin/issues/103
