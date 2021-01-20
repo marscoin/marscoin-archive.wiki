@@ -35,9 +35,9 @@ Fix it with
 
 The second dependency we have to make sure is installed are the boost libraries. (Unfortunately  apt-get install libboost-all-dev won't work as the latest Ubuntu version is not compatible). Download and compile a compatible version like this:
 
-    wget http://sourceforge.net/projects/boost/files/boost/1.61.0/boost_1_61_0.tar.gz
-    tar -xvf boost_1_61_0.tar.gz
-    cd boost_1_61_0.tar.gz
+    wget http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.gz
+    tar -xvf boost_1_58_0.tar.gz
+    cd boost_1_58_0.tar.gz
     ./bootstrap.sh
     ./b2 --with=all
 
@@ -51,7 +51,7 @@ You may have to autoremove any installed version
     sudo apt-get autoremove libboostx.yz-dev
     sudo apt-get autoremove libboost-all-dev
 
-After that, run configure with explicitly pointing to boost `./configure --with-boost=/your/path/boost_1_61_0/boost --with-boost-libdir=/your/path/boost_1_61_0/stage/lib` - see step 5
+After that, run configure with explicitly pointing to boost `./configure --with-boost=/your/path/boost_1_58_0/boost --with-boost-libdir=/your/path/boost_1_58_0/stage/lib` - see step 5
 
 ## 4. Checkout the Marscoin repo
 
@@ -62,7 +62,7 @@ After that, run configure with explicitly pointing to boost `./configure --with-
 ## 5. Build Marscoin!
 
     ./autogen.sh
-    ./configure --with-boost=/your/path/boost_1_61_0/boost --with-boost-libdir=/your/path/boost_1_61_0/stage/lib
+    ./configure --with-boost=/your/path/boost_1_58_0/boost --with-boost-libdir=/your/path/boost_1_58_0/stage/lib
     make
 
 This will build the `marscoind` node, the `marscoin-cli` command line interface and `marscoin-tx`.
@@ -114,6 +114,7 @@ Now run make again
 
     ./configure --with-gui=qt5
     make
+
 
 
 Helpful Links:
