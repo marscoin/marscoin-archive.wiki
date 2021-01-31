@@ -40,6 +40,7 @@ The second dependency we have to make sure is installed are the boost libraries.
     cd boost_1_58_0
     ./bootstrap.sh
     ./b2 --with=all
+    ./b2 install
 
 ### Boost Compile Issues
 Note: If, during the compile of `marscoin` you come across boost error messages in particular towards the end, check your installed boost version:
