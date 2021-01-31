@@ -31,13 +31,13 @@ If you run into this error
     
 Fix it with 
 
-    sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' ./dbinc/atomic.h
+    sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' ../dbinc/atomic.h
 
 The second dependency we have to make sure is installed are the boost libraries. (Unfortunately  apt-get install libboost-all-dev won't work as the latest Ubuntu version is not compatible). Download and compile a compatible version like this:
 
     wget http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.gz
     tar -xvf boost_1_58_0.tar.gz
-    cd boost_1_58_0.tar.gz
+    cd boost_1_58_0
     ./bootstrap.sh
     ./b2 --with=all
 
