@@ -3,17 +3,13 @@ The '''testnet''' is an alternative Marscoin [[block chain]], to be used for tes
 Run marscoin-qt or marscoind with the -testnet flag to use the testnet (or put testnet=1 in the marscoin.conf file).
 
 
-==Differences==
+## Differences
 * Default Marscoin network protocol listen port is 18337 (instead of 8338)
 * Default RPC connection port is 19981 (instead of 9981)
 * The protocol message header bytes are 0xfcc1b7dc (instead of 0xfbc0b6db) 
 * The IsStandard() check is disabled so that non-standard transactions can be experimented with.
 
 
-===Block explorers===
+## Block explorers
 * [https://testnet.marscoin.org Marscoin Testnet explorer]
 
-[[Category:Technical]]
-[[Category:Developer]]
-
-{{Marscoin documentation}}
