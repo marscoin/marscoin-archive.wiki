@@ -1,6 +1,7 @@
 # Build Marscoin for Linux (Full Build including QT GUI) using Ubuntu 20
 
 Using Ubuntu 20.04 LTS 64bit
+
 Supports OpenSSL v.1.1.1 and Boost v.1.70+
 
 ## 1. Update OS
