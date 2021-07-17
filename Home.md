@@ -1,1 +1,16 @@
-Welcome to the marscoin wiki!
+Welcome to the Marscoin Wiki!
+
+## v1.6 Build Notes
+
+[Linux Build Notes Ubuntu 20](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-v1.6-on-Ubuntu-20)
+
+
+## v1.5 Build Notes
+
+[MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes)
+
+[Windows Build Notes](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16)
+
+[Linux Build Notes Ubuntu 16/8](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-16)
+
+[Linux Build Notes Ubuntu 20](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-20)
