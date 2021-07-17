@@ -41,7 +41,9 @@
 
 ## Configure and Make
 
-    ./configure --with-boost=/usr/local/opt/boost@1.60
+    (check your boost version: /usr/local/Cellar/boost/<boost_version>)
+
+    ./configure --with-boost=/usr/local/opt/boost@1.76
 
     make
 
