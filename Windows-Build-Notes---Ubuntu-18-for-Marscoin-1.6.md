@@ -8,6 +8,12 @@ Set up core Linux tools
 
     sudo apt install git build-essential pkg-config autoconf libtool libboost-all-dev libssl-dev libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler
 
+Install BerkeleyDB 4 from archived Bitcoin repo
+
+    sudo add-apt-repository ppa:bitcoin/bitcoin
+    sudo apt-get update
+    sudo apt-get install libdb4.8-dev libdb4.8++-dev
+
 Set up Windows-specific Build Tools
 
     sudo apt install g++-mingw-w64-i686 mingw-w64-i686-dev g++-mingw-w64-x86-64 mingw-w64-x86-64-dev 
@@ -17,8 +23,6 @@ Set up Windows-specific Build Tools
     git clone https://github.com/marscoin/marscoin.git
 
 ## 3. Build Dependencies
-
-
 
     cd depends
 
