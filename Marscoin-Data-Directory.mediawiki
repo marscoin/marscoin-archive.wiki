@@ -11,8 +11,7 @@ The [[Marscoin]] '''data directory''' contains the files necessary for the Marsc
 |-
 | Mac || $HOME/Library/Application Support/Marscoin/ || /Users/<username>/Library/Application Support/Marscoin/marscoin.conf
 |-
-| Windows ||%APPDATA%\Marscoin\ || XP -- C:\Documents and Settings\<username>\Application Data\Marscoin\marscoin.conf
-Vista, 7 -- C:\Users\<username>\AppData\Roaming\Marscoin\marscoin.conf
+| Windows ||%APPDATA%\Marscoin\ ||  C:\Users\<username>\AppData\Roaming\Marscoin\marscoin.conf
 |-
 |}
 
