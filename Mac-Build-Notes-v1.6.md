@@ -40,9 +40,10 @@
     ./autogen.sh
 
 ## Configure and Make
+    
+Version 1.6 requires boost 1.60: 
 
     brew install boost@1.60 
-
     (brew edit boost@1.60 and comment "disable" line)
 
     ./configure --with-boost=/usr/local/opt/boost@1.60
