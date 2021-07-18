@@ -10,7 +10,7 @@ Welcome to the Marscoin Wiki!
 
 ## v1.5 Build Notes
 
-[MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes)
+[MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes-v1.5)
 
 [Windows Build Notes](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16)
 
