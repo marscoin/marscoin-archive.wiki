@@ -14,22 +14,6 @@
     export CPPFLAGS=-I/usr/local/opt/openssl@1.1/include
 
 
-## Alias new gcc (since QT5 newest requires C++11 support)
-
-    alias gcc='gcc-9'
-
-    alias g++='g++-9 -std=c++11'
-
-## Set Build Flags
-
-    export CXXFLAGS=-std=c++11
-
-    export PKG_CONFIG_PATH="/usr/local/opt/qt/lib/pkgconfig"
-
-    export LDFLAGS="-L/usr/local/opt/berkeley-db@4/lib -L/usr/local/opt/qt/lib -L/usr/local/opt/openssl/lib -L/usr/local/opt/boost@1.60/lib"
-
-    export CPPFLAGS="-I/usr/local/opt/berkeley-db@4/include -I/usr/local/opt/qt/include -I/usr/local/opt/openssl/include -I/usr/local/opt/boost@1.60/include"
-
 ## Clone and cd into repo
 
     git clone https://github.com/marscoin/marscoin/
