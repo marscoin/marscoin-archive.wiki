@@ -15,12 +15,22 @@ Set up core Linux tools
 
     sudo apt-get install git build-essential pkg-config autoconf automake libtool libboost-all-dev
 
-## 3. Checkout the Marscoin repo
+## 3. Build DB4 Dependency
+
+    wget http://download.oracle.com/berkeley-db/db-4.8.30.zip
+    unzip db-4.8.30.zip
+    cd db-4.8.30
+    cd build_unix/
+    ../dist/configure --prefix=/usr/local --enable-cxx
+    make
+    make install
+
+## 4. Checkout the Marscoin repo
 
     git clone https://github.com/marscoin/marscoin.git
     cd ./marscoin
 
-## 4. Switch to the latest Marscoin version
+## 5. Switch to the latest Marscoin version
 
     git checkout master-1.6
 
