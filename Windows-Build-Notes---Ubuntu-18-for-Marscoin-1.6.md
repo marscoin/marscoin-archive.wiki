@@ -21,6 +21,7 @@ Set up Windows-specific Build Tools
 ## 2. Clone Marscoin repo
 
     git clone https://github.com/marscoin/marscoin.git
+    cd marscoin
 
 ## 3. Build Dependencies
 
