@@ -9,9 +9,6 @@ The [[Marscoin]] '''data directory''' contains the files necessary for the Marsc
 |-
 | Linux || $HOME/.marscoin/ || /home/<username>/.marscoin/marscoin.conf
 |-
-| Mac || $HOME/Library/Application Support/Marscoin/ || /Users/<username>/Library/Application Support/Marscoin/marscoin.conf
-|-
-|-
 | Windows || %APPDATA%\Marscoin\ ||  C:\Users\<username>\AppData\Roaming\Marscoin\marscoin.conf
 |-
 |}
