@@ -1,5 +1,4 @@
 # To Build
----------------------
 
 ```bash
 ./autogen.sh
@@ -8,12 +7,11 @@ make
 make install # optional
 ```
 
-Dependency Build Instructions: Ubuntu & Debian
-----------------------------------------------
+# Dependency Build Instructions:
+
 Build requirements:
 
-	sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev
-	sudo apt-get install libboost-all-dev
+	sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev libboost-all-dev
 
  db4.8 packages are available [here](https://launchpad.net/~bitcoin/+archive/bitcoin).
  You can add the repository using the following command:
