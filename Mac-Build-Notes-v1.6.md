@@ -4,7 +4,7 @@
 
 ## Install dependencies including older Berkeley-db and newer gcc / g++ (than what is in XCode)
 
-    brew install gcc autoconf automake libtool berkeley-db@4 boost@1.60 miniupnpc openssl pkg-config protobuf qt5
+    brew install gcc autoconf automake libtool berkeley-db@4 boost@1.70 miniupnpc openssl pkg-config protobuf qt5
 
 
 ## OpenSSL 1.1 support
@@ -27,10 +27,10 @@
     
 Version 1.6 requires boost 1.60: 
 
-    brew install boost@1.60 
-    (brew edit boost@1.60 and comment "disable" line)
+    brew install boost@1.70
+    or get from https://www.boost.org/users/history/version_1_70_0.html and follow install instructions
 
-    ./configure --with-boost=/usr/local/opt/boost@1.60
+    ./configure --with-boost=/usr/local/opt/boost@1.70
 
     make
 
