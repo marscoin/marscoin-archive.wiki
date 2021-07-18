@@ -28,3 +28,5 @@ Build requirements:
 It might be that your system has boost in a different place. Try:
 
 `./configure --with-boost=/usr/lib/x86_64-linux-gnu`
+
+[Uninstalling and reinstalling different versions of boost](https://askubuntu.com/questions/397939/how-to-uninstall-boost-1-49-and-install-boost-1-54-in-ubuntu)
