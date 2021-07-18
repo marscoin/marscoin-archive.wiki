@@ -15,7 +15,7 @@ Set up core Linux tools
 
     sudo apt-get install git build-essential pkg-config autoconf automake libtool libboost-all-dev libssl-dev
 
-## 3. Build DB4 Dependency
+## 3. (Optional) Build DB4 Dependency
 
     wget http://download.oracle.com/berkeley-db/db-4.8.30.zip
     unzip db-4.8.30.zip
