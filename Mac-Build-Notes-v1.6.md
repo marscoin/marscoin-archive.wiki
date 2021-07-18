@@ -41,9 +41,11 @@
 
 ## Configure and Make
 
-    (check your boost version: /usr/local/Cellar/boost/<boost_version>)
+    brew install boost@1.60 
 
-    ./configure --with-boost=/usr/local/opt/boost@1.76
+    (brew edit boost@1.60 and comment "disable" line)
+
+    ./configure --with-boost=/usr/local/opt/boost@1.60
 
     make
 
