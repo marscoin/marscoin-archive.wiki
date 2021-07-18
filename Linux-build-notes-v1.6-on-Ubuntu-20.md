@@ -13,7 +13,7 @@ Supports OpenSSL v.1.1.1 and Boost v.1.70+
 
 Set up core Linux tools
 
-    sudo apt-get install git build-essential pkg-config autoconf automake libtool libboost-all-dev
+    sudo apt-get install git build-essential pkg-config autoconf automake libtool libboost-all-dev libssl-dev
 
 ## 3. Build DB4 Dependency
 
