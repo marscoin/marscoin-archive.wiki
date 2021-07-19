@@ -29,14 +29,15 @@ Version 1.6 requires boost 1.60+
 
 If using custom Boost:
 
-    brew install boost@1.70
-    or get from https://www.boost.org/users/history/version_1_70_0.html and follow install instructions
+    get from https://www.boost.org/users/history/version_1_70_0.html and follow install instructions
 
     ./configure --with-boost=/usr/local/opt/boost@1.70
 
-Otherwise (if using latest Boost):
+Otherwise (if using latest Boost via "brew install boost"):
 
     CPPFLAGS="$CPPFLAGS -DMAC_OSX -std=c++11 -std=gnu++11 -DBOOST_NO_CXX11_SCOPED_ENUMS"
+
+    ./configure
 
     make
 
