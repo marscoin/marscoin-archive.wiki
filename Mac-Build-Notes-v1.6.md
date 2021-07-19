@@ -26,6 +26,7 @@
 ## Configure and Make
     
 Version 1.6 requires boost 1.60+
+
 If using custom Boost:
 
     brew install boost@1.70
