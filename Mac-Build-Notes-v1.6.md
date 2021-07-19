@@ -29,13 +29,12 @@ Version 1.6 requires boost 1.60+
 
 If using custom Boost, get from https://www.boost.org/users/history/version_1_70_0.html and do the following:
 
-    sudo -s
-    ./bootstrap.sh
-    ./b2 toolset=clang cxxflags="-stdlib=libc++ -std=c++11" linkflags="-stdlib=libc++ -std=c++11" install --prefix=/usr/local
-    exit
+    sudo ./bootstrap.sh
+    sudo ./b2 toolset=clang cxxflags="-stdlib=libc++ -std=c++11" linkflags="-stdlib=libc++ -std=c++11" 
+    ./b2 install --prefix=/usr/local/opt
 
+    cd ..
     ./configure --with-boost=/usr/local/opt/boost@1.70
-
     make
 
 Otherwise, if using latest Boost via "brew install boost":
@@ -43,7 +42,6 @@ Otherwise, if using latest Boost via "brew install boost":
     CPPFLAGS="$CPPFLAGS -DMAC_OSX -std=c++11 -std=gnu++11 -DBOOST_NO_CXX11_SCOPED_ENUMS"
 
     ./configure
-
     make
 
 ## Create DMG for distribution
