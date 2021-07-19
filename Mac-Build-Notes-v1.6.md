@@ -27,7 +27,12 @@
     
 Version 1.6 requires boost 1.60+
 
-If using custom Boost, get from https://www.boost.org/users/history/version_1_70_0.html and follow install instructions
+If using custom Boost, get from https://www.boost.org/users/history/version_1_70_0.html and do the following:
+
+    sudo -s
+    ./bootstrap.sh
+    ./b2 toolset=clang cxxflags="-stdlib=libc++ -std=c++11" linkflags="-stdlib=libc++ -std=c++11" install --prefix=/usr/local
+    exit
 
     ./configure --with-boost=/usr/local/opt/boost@1.70
 
