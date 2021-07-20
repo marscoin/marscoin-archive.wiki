@@ -6,12 +6,6 @@ Set up core Linux tools
 
     sudo apt install git build-essential pkg-config autoconf libtool libboost-all-dev libssl-dev libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler
 
-Install BerkeleyDB 4 from archived Bitcoin repo
-
-    sudo add-apt-repository ppa:bitcoin/bitcoin
-    sudo apt-get update
-    sudo apt-get install libdb4.8-dev libdb4.8++-dev
-
 Set up Windows-specific Build Tools
 
     sudo apt install g++-mingw-w64-i686 mingw-w64-i686-dev g++-mingw-w64-x86-64 mingw-w64-x86-64-dev 
@@ -21,7 +15,7 @@ Set up Windows-specific Build Tools
     git clone https://github.com/marscoin/marscoin.git
     cd marscoin
 
-## 3. Build Dependencies
+## 3. Build MinGW Dependencies
 
     cd depends
 
@@ -32,13 +26,23 @@ Note: if using WSL, make sure your ${PATH} is only comprised of the linux filesy
     make HOST=x86_64-w64-mingw32 V=1
 
 
+## 4. Build Berkeley DB 4.8 from /contrib folder
+
+    ./contrib/install_db4.sh
+
+
+Set Build Flags for DB4
+
+    export BDB_PREFIX='~/marscoin/contrib/db4'
+
+
 ## 4. Build Marscoin
 
     cd ..
 
     ./autogen.sh
 
-    ./configure --prefix=`pwd`/depends/x86_64-w64-mingw32
+    ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --prefix=`pwd`/depends/x86_64-w64-mingw32
 
     make
 
