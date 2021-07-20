@@ -15,7 +15,9 @@ pacman -S mingw-w64-x86_64-protobuf
 
 pacman -S mingw-w64-x86_64-openssl
 
-pacman -S mingw-w64-qt5
+pacman -S mingw-w64-x86_64-qt5
+
+pacman -S mingw-w64-x86_64-boost
 
 
 
