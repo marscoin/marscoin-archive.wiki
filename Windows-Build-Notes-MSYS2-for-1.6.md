@@ -1,6 +1,6 @@
 **NOTE: Work in Progress**
 
-# Build Marscoin's Windows stack using the MinGW approach
+# Build Marscoin's Windows wallet/node using the MSys2 approach
 
 ## 1. Set up Msys2
 
