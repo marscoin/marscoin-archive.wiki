@@ -1,6 +1,4 @@
-# Build Marscoin for Windows (Full Build including QT) using Ubuntu 18.04
-
-Using Ubuntu 18.04 LTS - VM on Digital Ocean
+# Build Marscoin for Windows (Full Build including QT) using Ubuntu 18 / 20
 
 ## 1. Set up Build Environment
 
@@ -28,6 +26,11 @@ Set up Windows-specific Build Tools
     cd depends
 
     make HOST=x86_64-w64-mingw32 -j4
+
+Note: if using WSL, make sure your ${PATH} is only comprised of the linux filesystem (eg: PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin) and use the following variant:
+
+    make HOST=x86_64-w64-mingw32 V=1
+
 
 ## 4. Build Marscoin
 
