@@ -28,7 +28,7 @@ Note: if using WSL, make sure your ${PATH} is only comprised of the linux filesy
 
 ## 4. Build Berkeley DB 4.8 from /contrib folder
 
-    ./contrib/install_db4.sh
+    ./contrib/install_db4.sh `pwd`
 
 
 Set Build Flags for DB4
