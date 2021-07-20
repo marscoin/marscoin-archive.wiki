@@ -20,7 +20,6 @@ pacman -S mingw-w64-x86_64-qt5
 pacman -S mingw-w64-x86_64-boost
 
 
-
 ## OLD WIKI PAGE TEXT BELOW THIS LINE
 
 Download, unpack and build required dependencies.
