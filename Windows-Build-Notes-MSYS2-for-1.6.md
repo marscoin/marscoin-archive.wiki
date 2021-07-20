@@ -16,7 +16,7 @@ pacman -S mingw-w64-x86_64-protobuf
 pacman -S mingw-w64-x86_64-openssl
 
 
-
+## OLD WIKI PAGE TEXT BELOW THIS LINE
 
 Download, unpack and build required dependencies.
 Save them in c:\deps folder.
