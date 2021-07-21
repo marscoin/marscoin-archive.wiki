@@ -9,7 +9,11 @@
 Follow instructions on https://www.msys2.org/
 
 
-## 2. Install Dependencies
+## 2. Install Build Tools & Dependencies
+
+pacman -S base-devel
+
+pacman -S autogen
 
 pacman -S mingw-w64-x86_64-protobuf
 
@@ -19,6 +23,13 @@ pacman -S mingw-w64-x86_64-qt5
 
 pacman -S mingw-w64-x86_64-boost
 
+pacman -S mingw-w64-x86_64-libevent
+
+pacman -S mingw-w64-x86_64-qt-creator
+
+
+
+pacman -S mingw-w64-x86_64-miniupnpc
 
 ## OLD WIKI PAGE TEXT BELOW THIS LINE
 
