@@ -43,24 +43,18 @@ Download, unpack and build required dependencies.
 Save them in c:\deps folder.
 
 ### 2.1 OpenSSL:  https://www.openssl.org/source/openssl-1.1.1k.tar.gz
-From a MinGw shell (C:\MinGW\msys\1.0\msys.bat), unpack the source archive with tar (this will avoid symlink issues) 
-then configure and make:
 
-NOTE: For 32-bit builds, when you run the ./Configure command below, you must change mingw64 to mingw.
+    cd /c/deps/
 
-Exact Steps:
+    tar xvfz openssl-1.1.1k.tar.gz
 
-    $ cd /c/deps/
+    cd openssl-1.1.1k
 
-    $ tar xvfz openssl-1.1.1k.tar.gz
+    perl Configure no-zlib no-shared no-dso no-camellia no-capieng no-cast no-cms no-dtls1 no-gost no-heartbeats no-idea no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-sctp no-seed no-whirlpool no-rc2 no-rc4 no-ssl2 no-ssl3 mingw64
 
-    $ cd openssl-1.1.1k
+    make depend
 
-    $ ./Configure no-zlib no-shared no-dso no-krb5 no-camellia no-capieng no-cast no-cms no-dtls1 no-gost no-gmp no-heartbeats no-idea no-jpake no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-rsax no-sctp no-seed no-sha0 no-static_engine no-whirlpool no-rc2 no-rc4 no-ssl2 no-ssl3 mingw64
-
-    $ make depend
-
-    $ make
+    make
 
 
 ### 2.2 Berkeley DB: http://download.oracle.com/berkeley-db/db-4.8.30.tar.gz
