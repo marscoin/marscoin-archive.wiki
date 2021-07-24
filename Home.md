@@ -6,14 +6,14 @@ Welcome to the Marscoin Wiki!
 
 [MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes-v1.6)
 
-[Windows Build Notes](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-18---20-for-Marscoin-1.6)
+[Windows Build Notes (MSYS Approach)](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes-MSYS2-for-1.6)
 
 
 ## v1.5 Build Notes
 
 [MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes-v1.5)
 
-[Windows Build Notes](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16)
+[Windows Build Notes (Ubuntu/MinGW Approach)](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes---Ubuntu-16)
 
 [Linux Build Notes Ubuntu 16/8](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-16)
 
