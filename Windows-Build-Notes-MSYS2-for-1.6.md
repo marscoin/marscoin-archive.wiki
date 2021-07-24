@@ -118,7 +118,7 @@ Next, run these steps from a windows command prompt:
 
     cd \d\deps\QT\5.12.2
 
-    ./configure -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I \c\deps\openssl\include -L \c\deps\openssl
+    ./configure -platform win32-g++ -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I \c\deps\openssl\include -L \c\deps\openssl
 
     make -j4
 
