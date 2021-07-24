@@ -42,7 +42,7 @@ Set Build Flags for DB4
 
     ./autogen.sh
 
-    ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --prefix=`pwd`/depends/x86_64-w64-mingw32
+    ./configure BDB_LIBS="-L${BDB_PREFIX}/lib -ldb_cxx-4.8" BDB_CFLAGS="-I${BDB_PREFIX}/include" --prefix=`pwd`/depends/x86_64-w64-mingw32 --with-gui
 
     make
 
