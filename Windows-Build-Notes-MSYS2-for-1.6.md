@@ -90,7 +90,6 @@ Download and unpack inside your deps folder then configure and make:
 Download Qt5.15 base and tools: 
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qtbase-everywhere-src-5.15.2.tar.xz
 
-
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qttools-everywhere-src-5.15.2.tar.xz
 
 (I used http://sources.buildroot.net/qt5tools/qttools-everywhere-src-5.12.2.tar.xz )
