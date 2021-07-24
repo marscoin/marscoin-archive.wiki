@@ -70,23 +70,20 @@ From a MinGW shell unpack the source archive, configure and make:
     $ make
 
 
-### 2.3 qrencode http://fukuchi.org/works/qrencode/qrencode-4.0.2.tar.gz
+### 2.3 qrencode http://fukuchi.org/works/qrencode/qrencode-4.1.1.tar.gz
 Download and unpack inside your deps folder then configure and make:
 
-NOTE: If you are using the 32-bit toolchain, use the following LIBS line instead:
-LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw32/i686-w64-mingw32/lib/libz.a" \
+    tar xvzf qrencode-4.1.1.tar.gz
 
-    $ tar xvzf qrencode-4.0.2.tar.gz
+    cd qrencode-4.1.1
 
-    $ cd qrencode-4.0.2
-
-    $  LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw64/x86_64-w64-mingw32/lib/libz.a" \
+    LIBS="../libpng-1.6.34/.libs/libpng.a /c/mingw64/x86_64-w64-mingw32/lib/libz.a" \
     png_CFLAGS="-I../libpng-1.6.34" \
-    png_LIBS="-L../libpng-1.6.34/.libs" \
+    png_LIBS="-L../libpng-1.6.34/.libs" 
 
-    $ configure --enable-static --disable-shared --without-tools
+    ./configure --enable-static --disable-shared --without-tools
 
-    $ make
+    make
 
 
 ### 2.4 Qt5
