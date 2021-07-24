@@ -88,8 +88,11 @@ Download and unpack inside your deps folder then configure and make:
 
 ### 2.4 Qt5
 Download Qt5.15 base and tools: 
+
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qtbase-everywhere-src-5.15.2.tar.xz
+
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qttools-everywhere-src-5.15.2.tar.xz
+(I used http://sources.buildroot.net/qt5tools/qttools-everywhere-src-5.12.2.tar.xz )
 
 Unpack each into the new subfolder C:\deps\QT and rename the qtbase-everywhere-src-5.15.2 to just 5.15.2
 
