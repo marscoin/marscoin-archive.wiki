@@ -11,7 +11,8 @@ Follow instructions on https://www.msys2.org/
 
 ## 2. Install Build Tools & Dependencies
 
-(Need to streamline the following commands into 1-2)
+(Need to streamline the following commands into 1-2 commands)
+
 pacman -S base-devel
 
 pacman -S autogen
