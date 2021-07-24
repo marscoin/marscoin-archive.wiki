@@ -53,8 +53,6 @@ Save them in c:\deps folder.
 
     perl Configure no-zlib no-shared no-dso no-camellia no-capieng no-cast no-cms no-dtls1 no-gost no-heartbeats no-idea no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-sctp no-seed no-whirlpool no-rc2 no-rc4 no-ssl2 no-ssl3 mingw64
 
-    make depend
-
     make
 
 
