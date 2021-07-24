@@ -97,7 +97,7 @@ So when done you should have these two directories:
 
     C:\deps\QT\5.15.2
 
-    C:\deps\QT\qttools-opensource-src-5.7.1
+    C:\deps\QT\qttools-opensource-src-5.15.2
 
 
 NOTE: Some report that Windows anti-virus programs need to be disabled (or the ..\QT folder excluded) for QT to be built right
@@ -122,7 +122,7 @@ Next, run these steps from a windows command prompt:
 
     make -j4
 
-Add to $PATH: C:\deps\Qt\5.7.1\bin;C:\deps\Qt\qttools-opensource-src-5.7.1
+Add to $PATH: C:\deps\Qt\5.15.2\bin;C:\deps\Qt\qttools-opensource-src-5.15.2
 (Control Panel -> System -> Advanced System Settings -> Environment Variable)
 
 Close and reopen a windows command prompt to pick up the new PATH variable
