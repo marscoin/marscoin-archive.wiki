@@ -88,10 +88,11 @@ Download and unpack inside your deps folder then configure and make:
 
 ### 2.4 Qt5
 Download Qt5.15 base and tools: 
-
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qtbase-everywhere-src-5.15.2.tar.xz
 
+
 https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qttools-everywhere-src-5.15.2.tar.xz
+
 (I used http://sources.buildroot.net/qt5tools/qttools-everywhere-src-5.12.2.tar.xz )
 
 Unpack each into the new subfolder C:\deps\QT and rename the qtbase-everywhere-src-5.15.2 to just 5.15.2
@@ -125,18 +126,24 @@ Next, run these steps from a windows command prompt:
 
     make -j4
 
-Add to $PATH: C:\deps\Qt\5.15.2\bin;C:\deps\Qt\qttools-opensource-src-5.15.2
-(Control Panel -> System -> Advanced System Settings -> Environment Variable)
+Add to $PATH: 
 
-Close and reopen a windows command prompt to pick up the new PATH variable
+   nano ~/.bashrc
+   
+add this line:
+
+    export PATH=$PATH:"C:\deps\Qt\5.15.2\bin;C:\deps\Qt\qttools-opensource-src-5.15.2"
+
+
+Close and reopen the MSYS command prompt to pick up the new PATH variable
 
 Confirm your PATH is correct:
 
-    C:\> echo %path%
+    echo $PATH
 
 Run the following commands
 
-    cd \c\deps\Qt\qttools-opensource-src-5.7.1
+    cd /c/deps/QT/qttools-opensource-src-5.12.2/
 
     qmake qttools.pro
 
@@ -299,6 +306,3 @@ NOTE: There is an error in pnglibconf.h where several #define statements have ex
     $ make
 
     $ cp .libs/libpng16.a .libs/libpng.a
-
-
-
