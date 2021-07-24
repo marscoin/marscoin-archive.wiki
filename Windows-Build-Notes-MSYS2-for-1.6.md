@@ -116,11 +116,11 @@ To prevent an error during Marscoin configure when QT static plugins are not fou
 
 Next, run these steps from a windows command prompt:
 
-    C:\> cd C:\deps\QT\5.12.2
+    cd \d\deps\QT\5.12.2
 
-    C:\deps\QT\5.12.2> configure.bat -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I c:\deps\openssl\include -L c:\deps\openssl
+    ./configure -release -opensource -confirm-license -static -make libs -nomake tests -nomake examples -no-sql-sqlite -no-opengl -qt-zlib -qt-pcre -no-icu -no-gif -qt-libpng -qt-libjpeg -no-freetype -qt-zlib -no-angle -openssl -no-dbus -no-audio-backend -no-wmf-backend -no-qml-debug -I \c\deps\openssl\include -L \c\deps\openssl
 
-    C:\deps\QT\5.7.1> mingw32-make -j4
+    make -j4
 
 Add to $PATH: C:\deps\Qt\5.7.1\bin;C:\deps\Qt\qttools-opensource-src-5.7.1
 (Control Panel -> System -> Advanced System Settings -> Environment Variable)
@@ -133,13 +133,11 @@ Confirm your PATH is correct:
 
 Run the following commands
 
-    C:\> cd C:\deps\Qt\qttools-opensource-src-5.7.1
+    cd \c\deps\Qt\qttools-opensource-src-5.7.1
 
-    C:\deps\Qt\qttools-opensource-src-5.7.1> qmake qttools.pro
+    qmake qttools.pro
 
-    C:\deps\Qt\qttools-opensource-src-5.7.1> mingw32-make -j4
-
-
+    make -j4
 
 
 ## 3 Compiling Marscoin
