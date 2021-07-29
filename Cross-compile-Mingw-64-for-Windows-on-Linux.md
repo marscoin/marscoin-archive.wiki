@@ -12,17 +12,17 @@ Should give you some output
 
 ### Cross compile BerkelyDB
 You need to download and compile Berkely with 
-sudo ../dist/configure --host=x86_64-w64-mingw32 --enable-mingw --enable-cxx --disable-shared --disable-replication
+`sudo ../dist/configure --host=x86_64-w64-mingw32 --enable-mingw --enable-cxx --disable-shared --disable-replication`
 
 ### Cross compile Boost 1.70+
 You need to download and compile Boost static with mingw turned on
 https://www.boost.org/users/history/version_1_70_0.html
 Download, extract, then:
-sudo ./bootstrap.sh 
-sudo vi user-config.jam
+`sudo ./bootstrap.sh `
+`sudo vi user-config.jam`
 cat using gcc : mingw64 : x86_64-w64-mingw32-g++ ;
-sudo ./b2 --with-chrono --with-atomic --with-filesystem --with-iostreams --with-timer --with-system --with-program_options --with-thread address-model=64 target-os=windows toolset=gcc-mingw64  variant=release link=shared --user-config=./user-config.jam
-./b2 headers
+`sudo ./b2 --with-chrono --with-atomic --with-filesystem --with-iostreams --with-timer --with-system --with-program_options --with-thread address-model=64 target-os=windows toolset=gcc-mingw64  variant=release link=static --user-config=./user-config.jam`
+`./b2 headers`
 
 ### Cross compile Qt5 installation
 Download Qt5 > v.5.11 ... we use Qt 5.15.2 
