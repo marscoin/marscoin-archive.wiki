@@ -70,10 +70,10 @@ Set manual paths to:
 
 
 Troubleshooting useful links:
-https://stackoverflow.com/questions/2033997/how-to-compile-for-windows-on-linux-with-gcc-g
-https://stackoverflow.com/questions/61599025/cross-compile-modern-c-from-linux-to-windows
-https://stackoverflow.com/questions/64118672/compile-boost-python-1-73-0-for-windows-with-mingw64-on-fedora
-https://stackoverflow.com/questions/15852677/static-and-dynamic-shared-linking-with-mingw
-https://uncannier.com/cross-compile-qt-mingw-windows-applications-on-a-linux-host/
-https://wiki.qt.io/Building_a_static_Qt_for_Windows_using_MinGW
+* https://stackoverflow.com/questions/2033997/how-to-compile-for-windows-on-linux-with-gcc-g
+* https://stackoverflow.com/questions/61599025/cross-compile-modern-c-from-linux-to-windows
+* https://stackoverflow.com/questions/64118672/compile-boost-python-1-73-0-for-windows-with-mingw64-on-fedora
+* https://stackoverflow.com/questions/15852677/static-and-dynamic-shared-linking-with-mingw
+* https://uncannier.com/cross-compile-qt-mingw-windows-applications-on-a-linux-host/
+* https://wiki.qt.io/Building_a_static_Qt_for_Windows_using_MinGW
 
