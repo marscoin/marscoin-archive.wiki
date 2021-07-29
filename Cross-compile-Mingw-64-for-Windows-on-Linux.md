@@ -53,17 +53,17 @@ You need to download Qt5 Sources and compile static with mingw64 cross compile t
 
 ## OpenSSL static cross compile
 
-    cd /c/deps/
+cd /c/deps/
 
-    https://www.openssl.org/source/openssl-1.1.1k.tar.gz
+https://www.openssl.org/source/openssl-1.1.1k.tar.gz
 
-    tar xvfz openssl-1.1.1k.tar.gz
+tar xvfz openssl-1.1.1k.tar.gz
 
-    cd openssl-1.1.1k
+cd openssl-1.1.1k
 
-    sudo perl Configure no-zlib no-shared no-dso no-camellia no-capieng no-cast no-cms no-dtls1 no-gost no-heartbeats no-idea no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-sctp no-seed no-whirlpool no-rc2 no-rc4 no-ssl2 no-ssl3 mingw64 -static --static --cross-compile-prefix=x86_64-w64-mingw32-
+sudo perl Configure no-zlib no-shared no-dso no-camellia no-capieng no-cast no-cms no-dtls1 no-gost no-heartbeats no-idea no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-sctp no-seed no-whirlpool no-rc2 no-rc4 no-ssl2 no-ssl3 mingw64 -static --static --cross-compile-prefix=x86_64-w64-mingw32-
 
-    make
+make
 
 
 ## Marscoin cross compile
