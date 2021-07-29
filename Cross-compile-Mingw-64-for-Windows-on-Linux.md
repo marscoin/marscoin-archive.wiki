@@ -76,4 +76,5 @@ Troubleshooting useful links:
 * https://stackoverflow.com/questions/15852677/static-and-dynamic-shared-linking-with-mingw
 * https://uncannier.com/cross-compile-qt-mingw-windows-applications-on-a-linux-host/
 * https://wiki.qt.io/Building_a_static_Qt_for_Windows_using_MinGW
+* https://www.boost.org/doc/libs/1_76_0/libs/iostreams/doc/installation.html
 
