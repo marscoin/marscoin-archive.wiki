@@ -12,16 +12,22 @@ Should give you some output
 
 ### Cross compile BerkelyDB
 You need to download and compile Berkely with 
+
 `sudo ../dist/configure --host=x86_64-w64-mingw32 --enable-mingw --enable-cxx --disable-shared --disable-replication`
 
 ### Cross compile Boost 1.70+
 You need to download and compile Boost static with mingw turned on
 https://www.boost.org/users/history/version_1_70_0.html
 Download, extract, then:
+
 `sudo ./bootstrap.sh `
+
 `sudo vi user-config.jam`
+
 cat using gcc : mingw64 : x86_64-w64-mingw32-g++ ;
+
 `sudo ./b2 --with-chrono --with-atomic --with-filesystem --with-iostreams --with-timer --with-system --with-program_options --with-thread address-model=64 target-os=windows toolset=gcc-mingw64  variant=release link=static --user-config=./user-config.jam`
+
 `./b2 headers`
 
 ### Cross compile Qt5 installation
@@ -30,6 +36,7 @@ https://download.qt.io/archive/qt/5.15/5.15.2/single
 https://download.qt.io/archive/qt/5.15/5.15.2/single/qt-everywhere-src-5.15.2.tar.xz
 
 For Qt you have to switch to posix version of mingw
+
 `$ sudo update-alternatives --config x86_64-w64-mingw32-gcc`
 `<choose x86_64-w64-mingw32-gcc-posix from the list>`
 
@@ -37,19 +44,28 @@ For Qt you have to switch to posix version of mingw
 `<choose x86_64-w64-mingw32-g++-posix from the list>`
 
 You need to download Qt5 Sources and compile static with mingw64 cross compile turned on:
+
 `./configure -static -release -xplatform win32-g++ -device-option CROSS_COMPILE=/usr/bin/x86_64-w64-mingw32- -prefix /home/novalis78/Qt5.15.2/mingw_64 -opensource -confirm-license  -qt-zlib -qt-libpng -qt-webp -qt-libjpeg -qt-freetype  -no-opengl -skip qt3d -skip qtactiveqt -skip qtandroidextras -skip qtcharts -skip qtconnectivity -skip qtdatavis3d -skip qtdeclarative -skip qtdoc -skip qtgamepad -skip qtlocation -skip qtlottie -skip qtmacextras -skip qtmultimedia -skip qtnetworkauth -skip qtpurchasing -skip qtquick3d -skip qtquickcontrols -skip qtquickcontrols2 -skip qtquicktimeline -skip qtremoteobjects -skip qtscript -skip qtsensors -skip qtspeech -skip qtsvg -skip qtwayland -skip qtwebglplugin -skip qtwebview -skip webengine -make libs -nomake tools -nomake examples -nomake tests`
+
 `make`
+
 `make install`
 
 ## Marscoin cross compile
 Configure will be broken - won't find static and cross compiled dependencies. Run it to see if anything else fails.
 Then edit the Makefile
 Set manual paths to: 
+
 `BDB_LIBS`
+
 `BDB_CFLAGS`
+
 `BOOST_ROOT`
+
 `QT`
+
 ` ./configure --host=x86_64-w64-mingw32 --with-gui --enable-static --disable-shared BDB_LIBS="-L/opt/db/db4/lib -ldb_cxx-4.8" BDB_CFLAGS="-I/opt/db/db4/include" --with-boost-incdir=/opt/boost_1_70_0/boost --with-boost-libdir=/opt/boost_1_70_0/stage/lib`
+
 `make`
 
 
