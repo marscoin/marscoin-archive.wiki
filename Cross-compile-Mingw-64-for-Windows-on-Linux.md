@@ -51,7 +51,7 @@ You need to download Qt5 Sources and compile static with mingw64 cross compile t
 
 `make install`
 
-## OpenSSL static cross compile
+### OpenSSL static cross compile
 
 cd /c/deps/
 
