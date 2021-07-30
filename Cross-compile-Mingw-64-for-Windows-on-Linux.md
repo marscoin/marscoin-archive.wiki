@@ -74,15 +74,7 @@ Configure will be broken - won't find static and cross compiled dependencies. Ru
 Then edit the Makefile
 Set manual paths to: 
 
-`BDB_LIBS`
-
-`BDB_CFLAGS`
-
-`BOOST_ROOT`
-
-`QT`
-
-` ./configure --host=x86_64-w64-mingw32 --with-gui --enable-static --disable-shared BDB_LIBS="-L/opt/db/db4/lib -ldb_cxx-4.8" BDB_CFLAGS="-I/opt/db/db4/include" --with-boost-incdir=/opt/boost_1_70_0/boost --with-boost-libdir=/opt/boost_1_70_0/stage/lib`
+` ./configure --host=x86_64-w64-mingw32 --with-gui --enable-static QT_LIBS="L/path/to/Qt5.15.2/mingw_64/plugins/platforms" --disable-shared BDB_LIBS="-L/opt/db/db4/lib -ldb_cxx-4.8" BDB_CFLAGS="-I/opt/db/db4/include"  --with-qt-incdir=/path/to/Qt5.15.2/mingw_64/include --with-qt-libdir=/path/to/Qt5.15.2/mingw_64/lib  --with-qt-plugindir=/path/to/Qt5.15.2/mingw_64/plugins --with-qt-bindir=/path/to/Qt5.15.2/mingw_64/bin QT_LIBS="L/path/to/Qt5.15.2/mingw_64/lib" --disable-upnp-default --disable-tests`
 
 `make`
 
