@@ -30,6 +30,9 @@ cat using gcc : mingw64 : x86_64-w64-mingw32-g++ ;
 
 `./b2 headers`
 
+`export BOOST_ROOT=/your/path/to/boost`
+
+
 ### Cross compile Qt5 installation
 Download Qt5 > v.5.11 ... we use Qt 5.15.2 
 https://download.qt.io/archive/qt/5.15/5.15.2/single
