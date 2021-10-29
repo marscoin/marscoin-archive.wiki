@@ -25,6 +25,8 @@ Set up core Linux tools
     make
     make install
 
+This installs DB4's lib in /usr/local/lib and headers in / usr/local/includes. You can also use [this script](https://github.com/bitcoin/bitcoin/blob/master/contrib/install_db4.sh) to install DB4.
+
 ## 4. Checkout the Marscoin repo
 
     git clone https://github.com/marscoin/marscoin.git
