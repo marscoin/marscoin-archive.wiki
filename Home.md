@@ -22,3 +22,5 @@ Welcome to the Marscoin Wiki!
 ## Miscellaneous
 
 [Sample Marscoin Config](https://github.com/marscoin/marscoin/wiki/Sample-Config-File)
+
+[Install DB4 Script](https://github.com/marscoin/marscoin/wiki/install_db4_sh_script)
