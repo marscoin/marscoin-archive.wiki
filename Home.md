@@ -18,3 +18,7 @@ Welcome to the Marscoin Wiki!
 [Linux Build Notes Ubuntu 16/8](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-16)
 
 [Linux Build Notes Ubuntu 20](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-on-Ubuntu-20)
+
+## Miscellaneous
+
+[Sample Marscoin Config](https://github.com/marscoin/marscoin/wiki/Sample-Config-File)
