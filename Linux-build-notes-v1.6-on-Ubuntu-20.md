@@ -57,7 +57,7 @@ This will build the `marscoind` node, the `marscoin-cli` command line interface 
     make
 
 
-Issues with Berkley?
+# Issues with Berkley?
 This can be fixed by doing the following:
 
     cd ~/db-4.8.30.NC/build_unix make 
