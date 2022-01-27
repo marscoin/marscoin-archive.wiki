@@ -59,14 +59,19 @@ This will build the `marscoind` node, the `marscoin-cli` command line interface 
 
 Issues with Berkley?
 This can be fixed by doing the following:
-cd ~/db-4.8.30.NC/build_unix make 
-sudo make install
+
+    cd ~/db-4.8.30.NC/build_unix make 
+    sudo make install
+
 Check that there is a BerkeleyDB.4.8 folder in /usr/local
-ls /usr/local
+
+    ls /usr/local
+
 then create a symbolic link:
-ln -s /usr/local/BerkeleyDB.4.8 /usr/include/db4.8
-and then do:
-ln -s /usr/local/db4.8/include/* /usr/include ln -s /usr/local/db4.8/lib/* /usr/lib
+
+    ln -s /usr/local/BerkeleyDB.4.8 /usr/include/db4.8
+    ln -s /usr/local/db4.8/include/* /usr/include ln -s /usr/local/db4.8/lib/* /usr/lib
 
 When running into an atomic.h issue, apply this patch:
-sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' db-4.8.30.NC/dbinc/atomic.h
+
+    sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' db-4.8.30.NC/dbinc/atomic.h
