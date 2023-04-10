@@ -76,3 +76,8 @@ then create a symbolic link:
 When running into an atomic.h issue, apply this patch:
 
     sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' db-4.8.30.NC/dbinc/atomic.h
+
+#Issues with openssl
+
+    /usr/include/openssl/ec.h:1003:28: note: declared here
+    1003 | OSSL_DEPRECATEDIN_3_0 void EC_KEY_free(EC_KEY *key);
