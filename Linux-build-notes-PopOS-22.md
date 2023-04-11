@@ -95,3 +95,10 @@ Install OpenSSL 1.1.1
     sudo dpkg -i openssl_1.1.1f-1ubuntu2.17_amd64.deb
 
 
+# Issues with pthread_yield
+
+    /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/libdb_cxx-4.8.a(os_yield.o): in function `__os_yield':
+os_yield.c:(.text+0xd8): undefined reference to `pthread_yield'
+
+You might still reference a Berkely DB version compiled with a different GCC compiler than your main project
+Find your `libdb*` softlinks (in /usr/lib) and remove any references to a previous compiled Berkely version.
