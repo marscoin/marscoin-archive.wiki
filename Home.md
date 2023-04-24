@@ -1,5 +1,11 @@
 Welcome to the Marscoin Wiki!
 
+## v1.7 Build Notes
+
+[Linux Build Notes Ubuntu 22](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-v.1.7-on-Ubuntu-22.0)
+
+
+
 ## v1.6 Build Notes
 
 [Linux Build Notes Ubuntu 20](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-v1.6-on-Ubuntu-20)
