@@ -32,3 +32,16 @@ Set up core Linux tools
     make
 
 This will build the `marscoind` node, the `marscoin-cli` command line interface and `marscoin-tx`.
+
+
+## (Optional) Build DB4 Dependency
+
+    wget http://download.oracle.com/berkeley-db/db-4.8.30.zip
+    unzip db-4.8.30.zip
+    cd db-4.8.30
+    cd build_unix/
+    ../dist/configure --prefix=/usr/local --enable-cxx
+    make
+    make install
+
+This installs DB4's lib in /usr/local/lib and headers in / usr/local/includes. You can also use [this script](https://github.com/bitcoin/bitcoin/blob/master/contrib/install_db4.sh) to install DB4.
