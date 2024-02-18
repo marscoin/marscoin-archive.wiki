@@ -48,11 +48,15 @@ This installs DB4's lib in /usr/local/lib and headers in / usr/local/includes. Y
 
 # (Optional) unival build issue
 
-Enter the /src/unival folder and build manually (autogen.sh, configure, make)
+Enter the /src/unival folder and build manually
+
+    $ ./autogen.sh
+    $ ./configure
+    $ make
 
 # (Optional) compile error: secp256k1_recovery.h: file not found
 
-Install secp256k1 in subdirectory with:
+Install secp256k1 in subdirectory (/src/secp256k1) with:
 
     $ ./autogen.sh
     $ ./configure --enable-module-recovery
