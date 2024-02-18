@@ -45,3 +45,18 @@ This will build the `marscoind` node, the `marscoin-cli` command line interface 
     make install
 
 This installs DB4's lib in /usr/local/lib and headers in / usr/local/includes. You can also use [this script](https://github.com/bitcoin/bitcoin/blob/master/contrib/install_db4.sh) to install DB4.
+
+# (Optional) unival build issue
+
+Enter the /src/unival folder and build manually (autogen.sh, configure, make)
+
+# (Optional) compile error: secp256k1_recovery.h: file not found
+
+Install secp256k1 in subdirectory with:
+
+    $ ./autogen.sh
+    $ ./configure --enable-module-recovery
+    $ make
+    $ make check
+    $ sudo make install
+
