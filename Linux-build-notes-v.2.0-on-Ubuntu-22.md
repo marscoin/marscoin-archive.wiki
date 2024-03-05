@@ -44,6 +44,10 @@ This will build the `marscoind` node, the `marscoin-cli` command line interface 
     make
     make install
 
+When running into an atomic.h issue, apply this patch:
+
+    sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' db-4.8.30.NC/dbinc/atomic.h
+
 This installs DB4's lib in /usr/local/lib and headers in / usr/local/includes. You can also use [this script](https://github.com/bitcoin/bitcoin/blob/master/contrib/install_db4.sh) to install DB4.
 
 # (Optional) unival build issue
