@@ -44,6 +44,10 @@ This will build the `marscoind` node, the `marscoin-cli` command line interface 
     make
     make install
 
+and if needed
+
+    export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+
 When running into an atomic.h issue, apply this patch:
 
     sed -i 's/__atomic_compare_exchange/__atomic_compare_exchange_db/g' db-4.8.30.NC/dbinc/atomic.h
