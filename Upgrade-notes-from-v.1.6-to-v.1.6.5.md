@@ -1,6 +1,6 @@
 ## Upgrade Notes from v.1.6 to v.1.6.5 and v.1.7 to v.1.7.5
 
-This upgrade introduces the **ASERT (Aserti3-2d)** Difficulty Adjustment Algorithm to Marscoin. ASERT is a significant improvement over traditional difficulty adjustment algorithms, providing more regular block times under varying network conditions. This algorithm was initially proposed and implemented by Bitcoin Cash and has proven effective in maintaining consistent block intervals even with dramatic changes in hash rate.
+This upgrade introduces the **ASERT (Aserti3-2d)** Difficulty Adjustment Algorithm to Marscoin at block 3,000,000. ASERT is a significant improvement over traditional difficulty adjustment algorithms, providing more regular block times under varying network conditions. This algorithm was initially proposed and implemented by Bitcoin Cash and has proven effective in maintaining consistent block intervals even with dramatic changes in hash rate.
 
 For more detailed information on the ASERT algorithm, you can visit [Bitcoin Cash's reference documentation](https://reference.cash/protocol/blockchain/proof-of-work/difficulty-adjustment-algorithm).
 
