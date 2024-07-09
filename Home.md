@@ -4,7 +4,8 @@ Welcome to the Marscoin Wiki!
 
 [Linux Build Notes Ubuntu 22](https://github.com/marscoin/marscoin/wiki/Linux-build-notes-v.1.7-on-Ubuntu-22.0)
 
-
+## v.1.6.5 Upgrade Notes
+[Upgrade Notes](https://github.com/marscoin/marscoin/wiki/Upgrade-notes-from-v.1.6-to-v.1.6.5)
 
 ## v1.6 Build Notes
 
