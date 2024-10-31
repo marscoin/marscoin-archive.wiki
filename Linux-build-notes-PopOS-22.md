@@ -85,14 +85,14 @@ When running into an atomic.h issue, apply this patch:
 Install OpenSSL 1.1.1
 
 ## download binary openssl packages from Impish builds
-    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/openssl_1.1.1f-1ubuntu2.17_amd64.deb
-    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_1.1.1f-1ubuntu2.17_amd64.deb
-    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.17_amd64.deb
+    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/openssl_1.1.1f-1ubuntu2.23_amd64.deb
+    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_1.1.1f-1ubuntu2.23_amd64.deb
+    wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.23_amd64.deb
 
 ## install downloaded binary packages
-    sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.17_amd64.deb
-    sudo dpkg -i libssl-dev_1.1.1f-1ubuntu2.17_amd64.deb
-    sudo dpkg -i openssl_1.1.1f-1ubuntu2.17_amd64.deb
+    sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.23_amd64.deb
+    sudo dpkg -i libssl-dev_1.1.1f-1ubuntu2.23_amd64.deb
+    sudo dpkg -i openssl_1.1.1f-1ubuntu2.23_amd64.deb
 
 
 # Issues with pthread_yield
