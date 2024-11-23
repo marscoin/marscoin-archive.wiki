@@ -13,6 +13,8 @@ Welcome to the Marscoin Wiki!
 
 [MacOSX Build Notes](https://github.com/marscoin/marscoin/wiki/Mac-Build-Notes-v1.6)
 
+[MacOSX Build Notes Air](https://github.com/marscoin/marscoin/wiki/Mac-Air-Build-Notes-v.1.6-and-up)
+
 [Windows Build Notes (MSYS Approach)](https://github.com/marscoin/marscoin/wiki/Windows-Build-Notes-MSYS2-for-1.6)
 
 
