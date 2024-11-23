@@ -13,6 +13,30 @@ Homebrew simplifies dependency management. Open your terminal and run:
 
 This installs the required Boost, Qt 5, and OpenSSL 3 libraries. Homebrew may automatically upgrade existing formulae. If you encounter errors during installation, consult the Homebrew troubleshooting documentation.
 
+## Manual OpenSSL 1.1.1f Installation (For compatibility with older Marscoin versions)
+
+If using a very old Marscoin version, the Homebrew openssl may not be compatible. In this case, manually install OpenSSL 1.1.1f:
+Download: Download OpenSSL 1.1.1f (or a compatible version) from the official OpenSSL website: [https://www.openssl.org/source/](https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.openssl.org%2Fsource%2F) (Find a suitable 1.1.x version; 1.1.1f is used as an example).
+
+Extract: Extract the downloaded archive:
+
+    tar -xvf openssl-1.1.1f.tar.gz
+    cd openssl-1.1.1f
+
+Configure and Build: Configure and build OpenSSL with the following commands (adjust paths as needed):
+
+    ./config --prefix=/usr/local/openssl-1.1.1 --openssldir=/usr/local/openssl-1.1.1
+    make
+    sudo make install
+
+Set Environment Variables: Set the necessary environment variables:
+
+    export OPENSSL_ROOT_DIR=/usr/local/openssl-1.1.1
+    export OPENSSL_INCLUDE_DIR=$OPENSSL_ROOT_DIR/include
+    export OPENSSL_LIB_DIR=$OPENSSL_ROOT_DIR/lib
+    export PATH=$OPENSSL_ROOT_DIR/bin:$PATH
+
+
 ## 2. Checkout the Marscoin Repository
 Clone the Marscoin repository from GitHub:
 
