@@ -29,7 +29,11 @@ Configure and Build: Configure and build OpenSSL with the following commands (ad
     make
     sudo make install
 
-Download Boost: If boost@1.76 from Homebrew fails, download a compatible Boost version (e.g., 1.74 or 1.76) manually from the Boost website: [https://www.boost.org/users/download/](https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.boost.org%2Fusers%2Fdownload%2F)
+Download Boost: 
+
+    brew install boost@1.76
+
+If boost@1.76 from Homebrew fails, download a compatible Boost version (e.g., 1.74 or 1.76) manually from the Boost website: [https://www.boost.org/users/download/](https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.boost.org%2Fusers%2Fdownload%2F)
 
 Build Boost: Extract the Boost archive. Then, in the Boost directory, run:
 
